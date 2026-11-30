@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#3b4fd8">
+<title>人件費計算</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>人件費計算</h1>
+  <section id="cards" class="cards" aria-label="人件費のまとめ"></section>
+  <section class="panel">
+    <div id="tabs" class="tabs" role="tablist"></div>
+    <div class="nav">
+      <button id="prev" aria-label="前へ">◀</button>
+      <strong id="label"></strong>
+      <button id="next" aria-label="次へ">▶</button>
+    </div>
+    <div class="nav2">
+      <button id="today">今日</button>
+      <input id="jump" type="date" aria-label="日付を選ぶ">
+    </div>
+    <div id="total"></div>
+    <div id="list"></div>
+  </section>
+  <section class="panel">
+    <h2>スタッフ</h2>
+    <div id="staff"></div>
+    <form id="sform">
+      <label>名前<input id="s-name" required maxlength="20" placeholder="例: 中島"></label>
+      <label>時給（円）<input id="s-wage" type="number" min="0" step="10" inputmode="numeric" value="1150" required></label>
+      <button type="submit" class="pri">追加</button>
+    </form>
+  </section>
+  <footer>
+    <button id="export">バックアップを保存</button>
+    <label class="btn">バックアップを読み込む<input id="import" type="file" accept="application/json" hidden></label>
+  </footer>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
